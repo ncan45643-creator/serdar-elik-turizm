@@ -21,27 +21,20 @@ body{margin:0;font-family:Arial,sans-serif;background:#f5f5f5;color:#222;overflo
 a{text-decoration:none}
 section{scroll-margin-top:170px}
 .wrap{max-width:1150px;margin:auto;padding:18px 14px}
-
-/* Site açılış animasyonu */
 #acilis{position:fixed;inset:0;background:#074f3d;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;animation:acilisKaybol .5s ease 1.7s forwards}
 #acilis img{width:190px;height:190px;border-radius:50%;object-fit:cover;border:5px solid #c9a227;animation:acilisLogo 1.7s ease-in-out}
 #acilis h2{color:#fff;margin:0;font-size:32px;text-align:center;padding:0 14px}
 #acilis p{color:#c9a227;margin:0;font-weight:bold;font-size:18px}
 @keyframes acilisLogo{0%{transform:scale(.5);opacity:0}35%{transform:scale(1.12);opacity:1}55%{transform:scale(.95)}75%{transform:scale(1.06)}100%{transform:scale(1)}}
 @keyframes acilisKaybol{to{opacity:0;visibility:hidden}}
-
-/* Sarı kayan duyuru */
 .duyuru{overflow:hidden;background:#c9a227;color:#074f3d;font-weight:bold;padding:9px 0;white-space:nowrap}
 .duyuru-ic{display:inline-block;animation:kay 16s linear infinite}
 .duyuru-ic span{padding-right:40px}
 @keyframes kay{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* Giden servis */
 .yol{position:relative;height:40px;overflow:hidden;background:#e9f4ee}
 .yol:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:3px dashed #9db8aa}
 .servis{position:absolute;top:3px;left:-60px;font-size:30px;animation:servisGit 9s linear infinite}
 @keyframes servisGit{0%{left:-60px}80%{left:100%}100%{left:100%}}
-
 header{position:sticky;top:0;z-index:999;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
 .top{max-width:1150px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 14px}
 .logo{width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid #c9a227;animation:nabiz 2.5s ease-in-out infinite}
@@ -56,15 +49,14 @@ nav{background:#074f3d;padding:10px}
 .menu a{color:#fff;border:2px solid #c9a227;border-radius:30px;padding:9px 16px;font-weight:bold}
 .hero{max-width:1150px;margin:18px auto 0;padding:0 14px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
 .hero-text{background:#fff;border-radius:20px;padding:28px;animation:soldan .8s ease-out}
-.hero > img{width:100%;height:580px;object-fit:cover;object-position:center 20%;border-radius:20px;cursor:zoom-in;animation:sagdan .8s ease-out}
+.hero-foto{position:relative;animation:sagdan .8s ease-out}
+.hero-foto img{width:100%;height:580px;object-fit:cover;object-position:center 20%;border-radius:20px;cursor:zoom-in;display:block}
+.foto-butonlar{display:none}
 @keyframes soldan{from{opacity:0;transform:translateX(-45px)}to{opacity:1;transform:translateX(0)}}
 @keyframes sagdan{from{opacity:0;transform:translateX(45px)}to{opacity:1;transform:translateX(0)}}
 .hero-text h2{color:#074f3d;font-size:36px;margin:0 0 14px}
 .hero-text p{font-size:19px;line-height:1.55;color:#444}
-
-/* Laptopta boş yeri dolduran büyük animasyonlu logo */
 .hero-logo{width:260px;height:260px;border-radius:50%;object-fit:cover;border:4px solid #c9a227;display:block;margin:22px auto 0;animation:nabiz 2.5s ease-in-out infinite}
-
 .btn{display:inline-block;background:#074f3d;color:#fff;font-weight:bold;padding:14px 22px;border-radius:30px;margin:6px 6px 0 0}
 .btn.green{background:#25d366}
 .btn,.menu a,.social a,button{transition:transform .2s}
@@ -80,11 +72,8 @@ button:hover{transform:scale(1.02)}
 .card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
 .card h3{color:#074f3d;margin:0 0 9px;font-size:21px}
 .card p{color:#555;line-height:1.5;margin:0}
-
-/* 1 - Aşağı inince kartlar beliriyor, telefonda da */
 .belir{opacity:0;transform:translateY(50px) scale(.97);transition:opacity .9s ease,transform .9s ease}
 .belir.gorunur{opacity:1;transform:translateY(0) scale(1)}
-
 .news{border-top:5px solid #c9a227}
 .photo{padding:0;overflow:hidden;text-align:center}
 .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;cursor:zoom-in}
@@ -108,8 +97,6 @@ footer{background:#074f3d;color:#fff;text-align:center;padding:26px 14px;margin-
 #buyukFoto img{max-width:100%;max-height:85vh;border-radius:14px;object-fit:contain}
 #buyukFoto p{color:#fff;font-size:18px;margin:14px 0 0;text-align:center}
 #kapat{position:absolute;top:10px;right:22px;color:#fff;font-size:42px;cursor:pointer}
-
-/* Telefon düzeni */
 @media(max-width:700px){
 section{scroll-margin-top:155px}
 #acilis img{width:160px;height:160px}
@@ -121,19 +108,21 @@ section{scroll-margin-top:155px}
 .brand h1{font-size:27px}
 .brand p{font-size:16px}
 .call{font-size:18px;padding:13px 19px}
-
-/* Menü telefonda küçük ve ince */
 nav{padding:6px}
 .menu{gap:6px}
 .menu a{font-size:13px;padding:6px 10px;border-width:1px}
-
-/* Telefonda ilk kapak fotosu, yazı altında */
-.hero{display:flex;flex-direction:column;gap:14px;margin-top:12px}
-.hero > img{order:1;width:100%;height:270px}
-.hero-text{order:2}
-.hero-text h2{font-size:30px}
+.hero{display:flex;flex-direction:column;gap:0;margin-top:12px}
+.hero-foto{order:1}
+.hero-foto img{width:100%;height:340px;object-position:center 85%;border-radius:20px 20px 0 0}
+.foto-butonlar{display:flex;position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.55);padding:12px;gap:10px;border-radius:0}
+.foto-butonlar .btn{margin:0;padding:11px 12px;font-size:15px;white-space:nowrap;text-align:center}
+.foto-butonlar .btn.green{flex:1.4}
+.foto-butonlar .btn:not(.green){flex:1}
+.hero-text{order:2;border-radius:0 0 20px 20px;padding:20px}
+.hero-text h2{font-size:28px}
+.hero-text p{font-size:17px}
+.hero-text .btn{display:none}
 .hero-logo{display:none}
-
 .titlebox h2{font-size:31px}
 .grid2{gap:14px}
 .grid3{grid-template-columns:1fr}
@@ -202,7 +191,13 @@ nav{padding:6px}
 <a class="btn" href="#kayit">📝 Kayıt Ol</a>
 <img class="hero-logo" src="logo.jpg.jpeg" alt="Serdar Çelik Turizm Logo">
 </div>
+<div class="hero-foto">
 <img src="kapak.jpg.jpeg" alt="Serdar Çelik Turizm Sandıklı Servis">
+<div class="foto-butonlar">
+<a class="btn green" href="tel:+905542246078">📞 Ara: 05542246078</a>
+<a class="btn" href="#kayit">📝 Kayıt Ol</a>
+</div>
+</div>
 </div>
 
 <div class="wrap">
@@ -265,10 +260,28 @@ nav{padding:6px}
 </section>
 
 <section id="kayip">
-<div class="titlebox"><h2>🔎 Kayıp Eşya</h2><p>Serviste eşyanızı mı unuttunuz?</p></div>
-<div class="card center">
-<p>Serviste unuttuğunuz eşyalar için bize WhatsApp'tan yazın.</p><br>
-<a class="btn green" href="https://wa.me/905542246078?text=Merhaba,%20serviste%20e%C5%9Fyam%C4%B1%20unuttum." target="_blank">💬 WhatsApp'tan Yaz: 05542246078</a>
+<div class="titlebox"><h2>🔎 Kayıp Eşya</h2><p>Serviste eşyanızı mı unuttunuz? Formu doldurun, WhatsApp'tan bize gelsin: 05542246078</p></div>
+<div class="card">
+<form onsubmit="kayipGonder(event)">
+<label>Adınız Soyadınız</label>
+<input id="kayipAd" required placeholder="Adınızı yazın">
+<label>Telefonunuz</label>
+<input id="kayipTel" required placeholder="05xx xxx xx xx">
+<label>Ne Kaybettiniz?</label>
+<input id="kayipEsya" required placeholder="Örnek: çanta, mont, telefon, suluk">
+<label>Hangi Servis / Okul?</label>
+<select id="kayipOkul">
+<option>Mehmet Akif İlköğretim Okulu</option>
+<option>Özel Yalçın Anaokulu</option>
+<option>Kozanlar Tarım</option>
+<option>Diğer</option>
+</select>
+<label>Ne Zaman Kaybettiniz?</label>
+<input id="kayipZaman" placeholder="Örnek: bugün sabah, dün akşam">
+<label>Notunuz</label>
+<textarea id="kayipNot" rows="3" placeholder="Eşyanın rengi, nerede oturuyordunuz gibi yazabilirsiniz"></textarea>
+<button type="submit">💬 WhatsApp ile Gönder: 05542246078</button>
+</form>
 </div>
 </section>
 
@@ -377,6 +390,17 @@ var mesaj="Merhaba, servis kaydı yaptırmak istiyorum.\n\n"+
 "Not: "+document.getElementById("not").value;
 window.open("https://wa.me/905542246078?text="+encodeURIComponent(mesaj),"_blank");
 }
+function kayipGonder(e){
+e.preventDefault();
+var mesaj="🔎 Kayıp Eşya Bildirimi\n\n"+
+"Ad: "+document.getElementById("kayipAd").value+"\n"+
+"Telefon: "+document.getElementById("kayipTel").value+"\n"+
+"Kaybolan eşya: "+document.getElementById("kayipEsya").value+"\n"+
+"Servis/Okul: "+document.getElementById("kayipOkul").value+"\n"+
+"Ne zaman: "+document.getElementById("kayipZaman").value+"\n"+
+"Not: "+document.getElementById("kayipNot").value;
+window.open("https://wa.me/905542246078?text="+encodeURIComponent(mesaj),"_blank");
+}
 var secilenPuan=5;
 function puanSec(p){
 secilenPuan=p;
@@ -396,7 +420,7 @@ var mesaj="⭐ Yeni Site Yorumu\n\n"+
 "Yorum: "+document.getElementById("yorumYazi").value;
 window.open("https://wa.me/905542246078?text="+encodeURIComponent(mesaj),"_blank");
 }
-var fotolar=document.querySelectorAll(".photo img, .hero > img");
+var fotolar=document.querySelectorAll(".photo img, .hero-foto img");
 fotolar.forEach(function(foto){
 foto.onclick=function(){
 document.getElementById("buyukResim").src=foto.src;
@@ -407,8 +431,6 @@ document.getElementById("buyukFoto").style.display="flex";
 function fotoKapat(){
 document.getElementById("buyukFoto").style.display="none";
 }
-
-/* 1 - Kartlar aşağı inince beliriyor, telefon + laptop */
 var ogeler=document.querySelectorAll(".card, .titlebox");
 ogeler.forEach(function(o,i){
 o.classList.add("belir");
