@@ -6,7 +6,7 @@
 <link rel="icon" href="logo.jpg.jpeg" type="image/jpeg">
 <meta name="google-site-verification" content="bfCqqmh-DH319i280dc1HlNJW8wRp5eQsp1LuZdzFLc">
 <title>Serdar Çelik Turizm | Sandıklı Öğrenci Servisi, Mehmet Akif İlköğretim Okulu, Özel Yalçın Anaokulu</title>
-<meta name="description" content="Serdar Çelik Turizm, Sandıklı'da Mehmet Akif İlköğretim Okulu, Özel Yalçın Anaokulu servisleri ve Kozanlar Tarım servisleri. Sandıklı öğrenci servisi ve personel servisi. Telefon: 05542246078">
+<meta name="description" content="Serdar Çelik Turizm, Sandıklı'da Mehmet Akif İlköğretim Okulu, Özel Yalçın Anaokulu ve Kozanlar Tarım servisleri. Sandıklı öğrenci servisi ve personel servisi. Telefon: 05542246078">
 <meta property="og:title" content="Serdar Çelik Turizm | Sandıklı">
 <meta property="og:description" content="Sandıklı'da Mehmet Akif İlköğretim Okulu, Özel Yalçın Anaokulu ve Kozanlar Tarım servisleri. Telefon: 05542246078">
 <meta property="og:type" content="website">
@@ -16,19 +16,27 @@
 </script>
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#f5f5f5;color:#222}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f5f5;color:#222;overflow-x:hidden}
 a{text-decoration:none}
 section{scroll-margin-top:170px}
 .wrap{max-width:1150px;margin:auto;padding:18px 14px}
 
-/* 7 - Kayan duyuru */
+/* Site açılış animasyonu */
+#acilis{position:fixed;inset:0;background:#074f3d;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;animation:acilisKaybol .5s ease 1.7s forwards}
+#acilis img{width:190px;height:190px;border-radius:50%;object-fit:cover;border:5px solid #c9a227;animation:acilisLogo 1.7s ease-in-out}
+#acilis h2{color:#fff;margin:0;font-size:32px;text-align:center;padding:0 14px}
+#acilis p{color:#c9a227;margin:0;font-weight:bold;font-size:18px}
+@keyframes acilisLogo{0%{transform:scale(.5);opacity:0}35%{transform:scale(1.12);opacity:1}55%{transform:scale(.95)}75%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes acilisKaybol{to{opacity:0;visibility:hidden}}
+
+/* Sarı kayan duyuru */
 .duyuru{overflow:hidden;background:#c9a227;color:#074f3d;font-weight:bold;padding:9px 0;white-space:nowrap}
 .duyuru-ic{display:inline-block;animation:kay 16s linear infinite}
 .duyuru-ic span{padding-right:40px}
 @keyframes kay{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-/* 8 - Giden servis */
+/* Giden servis */
 .yol{position:relative;height:40px;overflow:hidden;background:#e9f4ee}
 .yol:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:3px dashed #9db8aa}
 .servis{position:absolute;top:3px;left:-60px;font-size:30px;animation:servisGit 9s linear infinite}
@@ -36,41 +44,30 @@ section{scroll-margin-top:170px}
 
 header{position:sticky;top:0;z-index:999;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
 .top{max-width:1150px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 14px}
-
-/* 6 - Logo büyüyüp küçülüyor */
 .logo{width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid #c9a227;animation:nabiz 2.5s ease-in-out infinite}
 @keyframes nabiz{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
-
 .brand{flex:1}
 .brand h1{margin:0;color:#074f3d;font-size:30px;line-height:1.05}
 .brand p{margin:4px 0 0;color:#777;font-size:17px}
-
-/* 4 - Ara butonu zıplıyor */
 .call{background:#25d366;color:#fff;font-weight:bold;font-size:20px;padding:14px 24px;border-radius:40px;animation:zipla 2.5s ease-in-out infinite}
 @keyframes zipla{0%,80%,100%{transform:translateY(0)}85%{transform:translateY(-7px)}90%{transform:translateY(0)}95%{transform:translateY(-4px)}}
-
 nav{background:#074f3d;padding:10px}
 .menu{max-width:1150px;margin:auto;display:flex;gap:9px;overflow-x:auto;white-space:nowrap;padding-bottom:2px}
 .menu a{color:#fff;border:2px solid #c9a227;border-radius:30px;padding:9px 16px;font-weight:bold}
 .hero{max-width:1150px;margin:18px auto 0;padding:0 14px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
-
-/* 2 - Açılış animasyonu */
 .hero-text{background:#fff;border-radius:20px;padding:28px;height:100%;animation:soldan .8s ease-out}
-.hero img{width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center 20%;border-radius:20px;cursor:zoom-in;animation:sagdan .8s ease-out}
+.hero > img{width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center 20%;border-radius:20px;cursor:zoom-in;animation:sagdan .8s ease-out}
 @keyframes soldan{from{opacity:0;transform:translateX(-45px)}to{opacity:1;transform:translateX(0)}}
 @keyframes sagdan{from{opacity:0;transform:translateX(45px)}to{opacity:1;transform:translateX(0)}}
-
 .hero-text h2{color:#074f3d;font-size:36px;margin:0 0 14px}
 .hero-text p{font-size:19px;line-height:1.55;color:#444}
+.hero-logo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #c9a227;display:block;margin:26px auto 0;animation:nabiz 2.5s ease-in-out infinite}
 .btn{display:inline-block;background:#074f3d;color:#fff;font-weight:bold;padding:14px 22px;border-radius:30px;margin:6px 6px 0 0}
 .btn.green{background:#25d366}
-
-/* 3 - Butonlar büyüyor */
 .btn,.menu a,.social a,button{transition:transform .2s}
 .btn:hover,.menu a:hover,.social a:hover{transform:scale(1.06)}
 .btn:active,.menu a:active,.social a:active,button:active{transform:scale(.97)}
 button:hover{transform:scale(1.02)}
-
 .titlebox{background:#fff;border-radius:20px;text-align:center;padding:24px 14px;margin:24px 0 16px}
 .titlebox h2{margin:0;color:#074f3d;font-size:36px}
 .titlebox p{margin:8px 0 0;color:#777;font-size:18px}
@@ -80,11 +77,8 @@ button:hover{transform:scale(1.02)}
 .card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
 .card h3{color:#074f3d;margin:0 0 9px;font-size:21px}
 .card p{color:#555;line-height:1.5;margin:0}
-
-/* 1 - Kartlar beliriyor */
 .belir{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
 .belir.gorunur{opacity:1;transform:translateY(0)}
-
 .news{border-top:5px solid #c9a227}
 .photo{padding:0;overflow:hidden;text-align:center}
 .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;cursor:zoom-in}
@@ -108,14 +102,23 @@ footer{background:#074f3d;color:#fff;text-align:center;padding:26px 14px;margin-
 #buyukFoto img{max-width:100%;max-height:85vh;border-radius:14px;object-fit:contain}
 #buyukFoto p{color:#fff;font-size:18px;margin:14px 0 0;text-align:center}
 #kapat{position:absolute;top:10px;right:22px;color:#fff;font-size:42px;cursor:pointer}
+
+/* Telefon düzeni */
 @media(max-width:700px){
+#acilis img{width:160px;height:160px}
+#acilis h2{font-size:27px}
+/* Sarı yazı telefonda küçük */
+.duyuru{font-size:12px;padding:5px 0}
+.yol{height:28px}
+.servis{font-size:21px;top:2px}
 .logo{width:86px;height:86px}
 .brand h1{font-size:27px}
 .brand p{font-size:16px}
 .call{font-size:18px;padding:13px 19px}
 .hero{grid-template-columns:1fr}
 .hero-text h2{font-size:30px}
-.hero img{min-height:250px}
+.hero > img{min-height:250px}
+.hero-logo{display:none}
 .titlebox h2{font-size:31px}
 .grid2{gap:14px}
 .grid3{grid-template-columns:1fr}
@@ -128,11 +131,18 @@ footer{background:#074f3d;color:#fff;text-align:center;padding:26px 14px;margin-
 }
 @media(prefers-reduced-motion:reduce){
 *{animation:none!important;transition:none!important}
+#acilis{display:none}
 .belir{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
+
+<div id="acilis">
+<img src="logo.jpg.jpeg" alt="Serdar Çelik Turizm">
+<h2>SERDAR ÇELİK TURİZM</h2>
+<p>Sandıklı • 05542246078</p>
+</div>
 
 <div class="duyuru">
 <div class="duyuru-ic">
@@ -175,6 +185,7 @@ footer{background:#074f3d;color:#fff;text-align:center;padding:26px 14px;margin-
 <p>2010'dan beri Sandıklı'da Mehmet Akif İlköğretim Okulu, Özel Yalçın Anaokulu ve Kozanlar Tarım servislerimiz güvenle devam ediyor.</p>
 <a class="btn green" href="tel:+905542246078">📞 Ara: 05542246078</a>
 <a class="btn" href="#kayit">📝 Kayıt Ol</a>
+<img class="hero-logo" src="logo.jpg.jpeg" alt="Serdar Çelik Turizm Logo">
 </div>
 <img src="kapak.jpg.jpeg" alt="Serdar Çelik Turizm Sandıklı Servis">
 </div>
@@ -289,12 +300,10 @@ footer{background:#074f3d;color:#fff;text-align:center;padding:26px 14px;margin-
 
 <section id="yorum">
 <div class="titlebox"><h2>⭐ Yorumlar</h2><p>Gerçek yorumlar burada yayınlanır</p></div>
-
 <div class="card center">
 <p>Henüz yayınlanan yorum yok.<br>İlk yorumu sen yaz 👇</p>
 </div>
 <br>
-
 <div class="card">
 <h3 class="center">⭐ Yorum Yaz</h3>
 <form onsubmit="yorumGonder(event)">
@@ -353,7 +362,6 @@ var mesaj="Merhaba, servis kaydı yaptırmak istiyorum.\n\n"+
 "Not: "+document.getElementById("not").value;
 window.open("https://wa.me/905542246078?text="+encodeURIComponent(mesaj),"_blank");
 }
-
 var secilenPuan=5;
 function puanSec(p){
 secilenPuan=p;
@@ -365,7 +373,6 @@ else{yildizlar[i].classList.remove("aktif");}
 document.getElementById("puanYazi").innerText=p+" yıldız";
 }
 puanSec(5);
-
 function yorumGonder(e){
 e.preventDefault();
 var mesaj="⭐ Yeni Site Yorumu\n\n"+
@@ -374,8 +381,7 @@ var mesaj="⭐ Yeni Site Yorumu\n\n"+
 "Yorum: "+document.getElementById("yorumYazi").value;
 window.open("https://wa.me/905542246078?text="+encodeURIComponent(mesaj),"_blank");
 }
-
-var fotolar=document.querySelectorAll(".photo img, .hero img");
+var fotolar=document.querySelectorAll(".photo img, .hero > img");
 fotolar.forEach(function(foto){
 foto.onclick=function(){
 document.getElementById("buyukResim").src=foto.src;
@@ -386,8 +392,6 @@ document.getElementById("buyukFoto").style.display="flex";
 function fotoKapat(){
 document.getElementById("buyukFoto").style.display="none";
 }
-
-/* 1 - Kartlar kaydırınca beliriyor */
 var ogeler=document.querySelectorAll(".card, .titlebox");
 ogeler.forEach(function(o){o.classList.add("belir");});
 var gozlemci=new IntersectionObserver(function(girisler){
