@@ -21,6 +21,7 @@ body{margin:0;font-family:Arial,sans-serif;background:#f5f5f5;color:#222;overflo
 a{text-decoration:none}
 section{scroll-margin-top:170px}
 .wrap{max-width:1150px;margin:auto;padding:18px 14px}
+#okumaCubugu{position:fixed;top:0;left:0;height:4px;width:0%;background:#c9a227;z-index:10001;transition:width .1s linear}
 #acilis{position:fixed;inset:0;background:#074f3d;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;animation:acilisKaybol .5s ease 1.7s forwards}
 #acilis img{width:190px;height:190px;border-radius:50%;object-fit:cover;border:5px solid #c9a227;animation:acilisLogo 1.7s ease-in-out}
 #acilis h2{color:#fff;margin:0;font-size:32px;text-align:center;padding:0 14px}
@@ -44,11 +45,11 @@ header{position:sticky;top:0;z-index:999;background:#fff;box-shadow:0 2px 10px r
 .brand p{margin:4px 0 0;color:#777;font-size:17px}
 .call{background:#25d366;color:#fff;font-weight:bold;font-size:20px;padding:14px 24px;border-radius:40px;animation:zipla 2.5s ease-in-out infinite}
 @keyframes zipla{0%,80%,100%{transform:translateY(0)}85%{transform:translateY(-7px)}90%{transform:translateY(0)}95%{transform:translateY(-4px)}}
-nav{background:#074f3d;padding:10px}
-.menu{max-width:1150px;margin:auto;display:flex;gap:9px;overflow-x:auto;white-space:nowrap;padding-bottom:2px}
-.menu a{color:#fff;border:2px solid #c9a227;border-radius:30px;padding:9px 16px;font-weight:bold}
+nav{background:#074f3d;padding:8px 10px}
+.menu{max-width:1150px;margin:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;overflow-x:visible;white-space:normal}
+.menu a{color:#fff;border:2px solid #c9a227;border-radius:30px;padding:7px 12px;font-size:14px;font-weight:bold;display:inline-flex;align-items:center}
 .hero{max-width:1150px;margin:18px auto 0;padding:0 14px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
-.hero-text{background:#fff;border-radius:20px;padding:28px;animation:soldan .8s ease-out}
+.hero-text{background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:center;animation:soldan .8s ease-out}
 .hero-foto{position:relative;animation:sagdan .8s ease-out}
 .hero-foto img{width:100%;height:580px;object-fit:cover;object-position:center 20%;border-radius:20px;cursor:zoom-in;display:block}
 .foto-butonlar{display:none}
@@ -56,7 +57,8 @@ nav{background:#074f3d;padding:10px}
 @keyframes sagdan{from{opacity:0;transform:translateX(45px)}to{opacity:1;transform:translateX(0)}}
 .hero-text h2{color:#074f3d;font-size:36px;margin:0 0 14px}
 .hero-text p{font-size:19px;line-height:1.55;color:#444}
-.hero-logo{width:260px;height:260px;border-radius:50%;object-fit:cover;border:4px solid #c9a227;display:block;margin:22px auto 0;animation:nabiz 2.5s ease-in-out infinite}
+.hero-actions{margin-top:6px}
+.hero-logo{display:none}
 .btn{display:inline-block;background:#074f3d;color:#fff;font-weight:bold;padding:14px 22px;border-radius:30px;margin:6px 6px 0 0}
 .btn.green{background:#25d366}
 .btn,.menu a,.social a,button{transition:transform .2s}
@@ -97,6 +99,8 @@ footer{background:#074f3d;color:#fff;text-align:center;padding:26px 14px;margin-
 #buyukFoto img{max-width:100%;max-height:85vh;border-radius:14px;object-fit:contain}
 #buyukFoto p{color:#fff;font-size:18px;margin:14px 0 0;text-align:center}
 #kapat{position:absolute;top:10px;right:22px;color:#fff;font-size:42px;cursor:pointer}
+#sabitWa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 4px 14px rgba(0,0,0,.28);z-index:998;animation:nabiz 2.5s ease-in-out infinite}
+#yukariCik{position:fixed;right:18px;bottom:86px;width:50px;height:50px;border-radius:50%;background:#074f3d;color:#fff;border:2px solid #c9a227;display:none;align-items:center;justify-content:center;font-size:22px;padding:0;box-shadow:0 4px 12px rgba(0,0,0,.25);z-index:998;cursor:pointer}
 @media(max-width:700px){
 section{scroll-margin-top:155px}
 #acilis img{width:160px;height:160px}
@@ -108,9 +112,9 @@ section{scroll-margin-top:155px}
 .brand h1{font-size:27px}
 .brand p{font-size:16px}
 .call{font-size:18px;padding:13px 19px}
-nav{padding:6px}
-.menu{gap:6px}
-.menu a{font-size:13px;padding:6px 10px;border-width:1px}
+nav{padding:6px 8px}
+.menu{gap:5px;flex-wrap:wrap;justify-content:center;overflow-x:visible;white-space:normal}
+.menu a{font-size:12px;padding:5px 9px;border-width:1px}
 .hero{display:flex;flex-direction:column;gap:0;margin-top:12px}
 .hero-foto{order:1}
 .hero-foto img{width:100%;height:340px;object-position:center 85%;border-radius:20px 20px 0 0}
@@ -118,7 +122,7 @@ nav{padding:6px}
 .foto-butonlar .btn{margin:0;padding:11px 12px;font-size:15px;white-space:nowrap;text-align:center}
 .foto-butonlar .btn.green{flex:1.4}
 .foto-butonlar .btn:not(.green){flex:1}
-.hero-text{order:2;border-radius:0 0 20px 20px;padding:20px}
+.hero-text{order:2;display:block;border-radius:0 0 20px 20px;padding:20px}
 .hero-text h2{font-size:28px}
 .hero-text p{font-size:17px}
 .hero-text .btn{display:none}
@@ -141,6 +145,8 @@ nav{padding:6px}
 </style>
 </head>
 <body>
+
+<div id="okumaCubugu"></div>
 
 <div id="acilis">
 <img src="logo.jpg.jpeg" alt="Serdar Çelik Turizm">
@@ -187,9 +193,10 @@ nav{padding:6px}
 <div class="hero-text">
 <h2>Sandıklı Öğrenci ve Personel Servisi</h2>
 <p>2010'dan beri Sandıklı'da Mehmet Akif İlköğretim Okulu, Özel Yalçın Anaokulu ve Kozanlar Tarım servislerimiz güvenle devam ediyor.</p>
+<div class="hero-actions">
 <a class="btn green" href="tel:+905542246078">📞 Ara: 05542246078</a>
 <a class="btn" href="#kayit">📝 Kayıt Ol</a>
-<img class="hero-logo" src="logo.jpg.jpeg" alt="Serdar Çelik Turizm Logo">
+</div>
 </div>
 <div class="hero-foto">
 <img src="kapak.jpg.jpeg" alt="Serdar Çelik Turizm Sandıklı Servis">
@@ -232,11 +239,12 @@ nav{padding:6px}
 </section>
 
 <section id="okullar">
-<div class="titlebox"><h2>🎓 Okullarımız</h2><p>Servis yaptığımız okullar ve firmalar</p></div>
+<div class="titlebox"><h2>🎓 Referanslar</h2><p>Servis yaptığımız okullar ve firmalar</p></div>
 <div class="grid3">
 <div class="card"><h3>🏫 Mehmet Akif İlköğretim Okulu</h3><p>Öğrenci servisimiz sabah,öğlen ve akşam devam ediyor.</p></div>
 <div class="card"><h3>🏫 Özel Yalçın Anaokulu</h3><p>Minik öğrencilerimiz için güvenli servis.</p></div>
 <div class="card"><h3>🌱 Kozanlar Tarım</h3><p>Sera personeli için sabah ve akşam servis.</p></div>
+<div class="card"><h3>🌱 Sera Ulaşımı</h3><p>Sera personeli için güvenli ulaşım.</p></div>
 </div>
 </section>
 
@@ -369,8 +377,11 @@ nav{padding:6px}
 <b>SERDAR ÇELİK TURİZM</b><br>
 Sandıklı, Afyonkarahisar<br>
 05542246078<br>
-© 2026 Serdar Çelik Turizm
+©️ 2026 Serdar Çelik Turizm
 </footer>
+
+<button id="yukariCik" type="button" aria-label="Yukarı çık" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<a id="sabitWa" href="https://wa.me/905542246078" target="_blank" aria-label="WhatsApp">💬</a>
 
 <div id="buyukFoto" onclick="fotoKapat()">
 <span id="kapat">✕</span>
@@ -449,6 +460,13 @@ ogeler.forEach(function(o){gozlemci.observe(o);});
 }else{
 ogeler.forEach(function(o){o.classList.add("gorunur");});
 }
+window.addEventListener("scroll",function(){
+var kaydirma=document.documentElement.scrollTop||document.body.scrollTop;
+var toplam=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+var yuzde=toplam>0?(kaydirma/toplam)*100:0;
+document.getElementById("okumaCubugu").style.width=yuzde+"%";
+document.getElementById("yukariCik").style.display=kaydirma>300?"flex":"none";
+});
 </script>
 
 </body>
